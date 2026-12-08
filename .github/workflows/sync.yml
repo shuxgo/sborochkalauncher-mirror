@@ -3,7 +3,7 @@ name: Sync public pack mirror
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17,47 * * * *'
+    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
